@@ -85,9 +85,9 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'achievers_academy_db',
-        'USER': 'root',
-        'PASSWORD': '',
-        'HOST': 'localhost',
+        'USER': 'django_user',
+        'PASSWORD': 'Swami@1919',
+        'HOST': '127.0.0.1',
         'PORT': '3306',
     }
 }
